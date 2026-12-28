@@ -4,8 +4,8 @@ from typing import Annotated, Literal
 
 from fastapi import APIRouter, Path, Query, Request
 
-from app.core.errors import AppError
-from app.models.schemas import (
+from ...core.errors import AppError
+from ...models.schemas import (
     AnalysisListResponse,
     AnalysisResponse,
     AnalysisSummary,

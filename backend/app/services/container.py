@@ -4,10 +4,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from app.core.config import Settings
-from app.services.analysis_service import AnalysisService
-from app.services.history_store import AnalysisHistoryStore
-from app.services.model_service import DistilBertModelService, Predictor
+from ..core.config import Settings
+from .analysis_service import AnalysisService
+from .history_store import AnalysisHistoryStore
+from .model_service import DistilBertModelService, Predictor
 
 
 @dataclass(slots=True)

@@ -2,7 +2,7 @@
 
 from fastapi import APIRouter, Request
 
-from app.models.schemas import ModelStatusResponse, ModelTechnicalInfo
+from ...models.schemas import ModelStatusResponse, ModelTechnicalInfo
 
 router = APIRouter(tags=["model"])
 

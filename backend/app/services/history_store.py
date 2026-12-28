@@ -11,7 +11,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-from app.models.schemas import AnalysisResponse
+from ..models.schemas import AnalysisResponse
 
 logger = logging.getLogger("app.history")
 

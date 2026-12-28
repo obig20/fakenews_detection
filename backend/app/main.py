@@ -6,17 +6,17 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app import __version__
-from app.api.routes.analyses import router as analyses_router
-from app.api.routes.health import router as health_router
-from app.api.routes.model import router as model_router
-from app.core.config import Settings, get_settings
-from app.core.errors import register_exception_handlers
-from app.core.logging import configure_logging
-from app.core.middleware import RequestContextMiddleware
-from app.services.container import Services, build_services
-from app.services.history_store import AnalysisHistoryStore
-from app.services.model_service import ModelUnavailableError, Predictor
+from . import __version__
+from .api.routes.analyses import router as analyses_router
+from .api.routes.health import router as health_router
+from .api.routes.model import router as model_router
+from .core.config import Settings, get_settings
+from .core.errors import register_exception_handlers
+from .core.logging import configure_logging
+from .core.middleware import RequestContextMiddleware
+from .services.container import Services, build_services
+from .services.history_store import AnalysisHistoryStore
+from .services.model_service import ModelUnavailableError, Predictor
 
 API_DESCRIPTION = """
 FakeGuard exposes a local DistilBERT sequence-classification model for headline and

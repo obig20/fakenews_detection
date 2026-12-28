@@ -4,8 +4,8 @@ from datetime import UTC, datetime
 
 from fastapi import APIRouter, Request
 
-from app import __version__
-from app.models.schemas import HealthResponse
+from ... import __version__
+from ...models.schemas import HealthResponse
 
 router = APIRouter(tags=["system"])
 

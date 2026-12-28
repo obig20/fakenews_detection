@@ -6,11 +6,11 @@ import logging
 from datetime import UTC, datetime
 from uuid import uuid4
 
-from app.core.config import Settings
-from app.core.errors import AppError
-from app.models.schemas import AnalysisResponse, ModelSummary
-from app.services.history_store import AnalysisHistoryStore, HistoryStoreError
-from app.services.model_service import (
+from ..core.config import Settings
+from ..core.errors import AppError
+from ..models.schemas import AnalysisResponse, ModelSummary
+from .history_store import AnalysisHistoryStore, HistoryStoreError
+from .model_service import (
     ModelInferenceError,
     ModelUnavailableError,
     Predictor,
